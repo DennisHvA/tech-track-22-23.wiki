@@ -1,7 +1,9 @@
 ## WK 2022
 
-<img width="631" alt="Schermafbeelding 2022-11-01 om 22 46 27" src="https://user-images.githubusercontent.com/94405795/199350386-892760f2-d4f7-419f-9ba5-d229e3db044b.png">
-<img width="813" alt="Schermafbeelding 2022-11-01 om 23 01 49" src="https://user-images.githubusercontent.com/94405795/199350402-ad3eefcf-4c5c-48db-9115
+<img width="631" alt="Schermafbeelding 2022-11-01 om 22 46 27" src="https://user-images.githubusercontent.com/94405795/199350386-892760f2-d4f7-419f-
+<img width="813" alt="Schermafbeelding 2022-11-01 om 23 01 49" src="https://user-images.githubusercontent.com/94405795/199350577-c9c9b67c-903e-49c7-a9c5-004552d44cc4.png">
+9ba5-d229e3db044b.png">
+
 ![1600x900](https://user-images.githubusercontent.com/94405795/199350412-6311d72e-7c97-414e-90ec-6914d5ed37d9.jpg)
 -58e287aa7760.png">
 
