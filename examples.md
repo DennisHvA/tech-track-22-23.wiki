@@ -9,8 +9,10 @@
 ## Eredivisie
 
 <img width="599" alt="Schermafbeelding 2022-11-01 om 22 38 10" src="https://user-images.githubusercontent.com/94405795/199347030-54d5e4b8-0b84-4577-91c2-c06f8e1301e3.png">
-<img width="319" alt="Schermafbeelding 2022-11-01 om 22 38 42" src="https://user-images.githubusercontent.com/94405795/199347036-f89a28c8-e03f-48fa-a5a6-7f0e6924eb5e.png">
-<img width="599" alt="Schermafbeelding 2022-11-01 om 22 38 10" src="https://user-images.githubusercontent.com/94405795/199347042-5b13f11a-fdcb-4868-a18e-80133bf67a00.png">
+<img width="319" alt="Schermafbeelding 2022-11-01 om 22 38 42" src="https://user-images.githubusercontent.com/94405795/199347036-f89a28c8-e03f-48fa-a
+<img width="393" alt="Schermafbeelding 2022-11-01 om 22 39 07" src="https://user-images.githubusercontent.com/94405795/199351345-85096866-084e-4ad4-a143-d4ef80a33dac.png">
+5a6-7f0e6924eb5e.png">
+
 
 [bron](https://eredivisie.nl/competitie/stand/)
 
