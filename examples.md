@@ -7,9 +7,11 @@
 
 
 ## Eredivisie
+<img width="599" alt="Schermafbeelding 2022-11-01 om 22 38 10" src="https://user-images.githubusercontent.com/94405795/199351446-f203a925-a87a-4d6d-9a99-5695b98b6cdf.png">
+<img width="319" alt="Schermafbeelding 2022-11-01 om 22 38 42" src="https://user-images.githubusercontent.com/94405795/199351453-8ed3d2a6-1456-41d8-9457-e6c80265af69.png">
+<img width="393" alt="Schermafbeelding 2022-11-01 om 22 39 07" src="https://user-images.githubusercontent.com/94405795/199351464-35f8ee65-b957-48af-9132-24f18548c1ba.png">
 
-<img width="599" alt="Schermafbeelding 2022-11-01 om 22 38 10" src="https://user-images.githubusercontent.com/94405795/199347030-54d5e4b8-0b84-4577-91c2-c06f8e1301e3.png">
-<img width="319" alt="Schermafbeelding 2022-11-01 om 22 38 42" src="https://user-images.githubusercontent.com/94405795/199347036-f89a28c8-e03f-48fa-a
+
 
 
 
