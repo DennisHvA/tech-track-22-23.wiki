@@ -11,8 +11,8 @@ Het was erg lastig om een andere api te vinden gratis was, duidelijke documentat
 
 Uiteindelijk heb ik een api gevonden die gratis is. De api is nog goed onderhouden toen ik testte wat de huidige stand van de eredivisie was. De api heeft niet veel documentatie, maar heeft wel alles wat ik denk nodig te hebben. Hij laat de parameters zien die ik nodig heb om de juiste data te vinden. Ook is het erg makkelijk om de data te fetchen doordat er in de site waar de api op staan een tool zit waarmee je een taal kan aanklikken en hij geeft dan alle regels code. Ook zit in de site een tool waar je parameters kan veranderen en hij geeft dan ook een voorbeeld hoe je dit in de code moet doen. Het enige nadeel is dat je maar 100 requests per dag kan doen, maar er komen geen kosten bij als je daar perongeluk overheen gaat. Je kan dan niet bij de api voor die dag. 
 
-Api: [https://rapidapi.com/GiulianoCrescimbeni/api/football98](https://rapidapi.com/GiulianoCrescimbeni/api/football98)
-Documentatie: [https://docs.google.com/document/d/1jX1O0w-elFlrNrP_x27vK-8pYrasIGAJjm_XjO8luJw/edit](https://docs.google.com/document/d/1jX1O0w-elFlrNrP_x27vK-8pYrasIGAJjm_XjO8luJw/edit)
+* Api: [https://rapidapi.com/GiulianoCrescimbeni/api/football98](https://rapidapi.com/GiulianoCrescimbeni/api/football98)
+* Documentatie: [https://docs.google.com/document/d/1jX1O0w-elFlrNrP_x27vK-8pYrasIGAJjm_XjO8luJw/edit](https://docs.google.com/document/d/1jX1O0w-elFlrNrP_x27vK-8pYrasIGAJjm_XjO8luJw/edit)
 
 Code voorbeeld:
 ```
@@ -30,4 +30,7 @@ Code voorbeeld:
 ```
 
 ## Spotify
-[https://developer.spotify.com](https://developer.spotify.com)
+
+Ook heb ik gekeken naar de Spotify api. Dit was erg makkelijk te vinden met een duidelijke site en veel documentatie.
+
+* [https://developer.spotify.com](https://developer.spotify.com)
