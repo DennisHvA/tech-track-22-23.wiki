@@ -1,4 +1,4 @@
-## WK 2022
+## WK Voetbal
 <img width="1264" alt="Schermafbeelding 2022-11-01 om 23 07 31" src="https://user-images.githubusercontent.com/94405795/199351196-7455b17d-887e-4cef-a094-c6c321d464fe.png">
 <img width="631" alt="Schermafbeelding 2022-11-01 om 22 46 27" src="https://user-images.githubusercontent.com/94405795/199350681-b0ad763c-2746-4466-bd7b-2c04a8e3c3bc.png">
 <img width="813" alt="Schermafbeelding 2022-11-01 om 23 01 49" src="https://user-images.githubusercontent.com/94405795/199350710-0faea416-1693-4b5d-8585-05bc0d112e7b.png">
