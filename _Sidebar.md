@@ -17,4 +17,4 @@
 * [Reflection](https://github.com/DennisHvA/tech-track-22-23/wiki/reflection)
 
 # Resources
-* [List](https://github.com/DennisHvA/tech-track-22-23/wiki)
+* [List](https://github.com/DennisHvA/tech-track-22-23/wiki/list)
