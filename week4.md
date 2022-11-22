@@ -6,4 +6,4 @@ In de tabel vond ik de kopjes niet goed passen bij wat ik wil. In de array werd 
 
 In de loop van de week ben ik er ook achter gekomen hoe ik alle landen uit mijn array op de kaart kan kleuren, hoe ik mijn tabel kan sorteren aan de hand van de positie van het land (hoe goed ze het doen op het WK) en hoe ik de url van de vlaggen in een image tag kan zetten. 
 
-Deze week heb ik niet zoveel gedaan omdat ik ziek was, maar naar mijn idee ben ik al een eind. De komende week wil ik gaan kijken voor interactiviteit kan toepassen op de kaart, styling gaan gebruiken en kijken naar animatie door middel van GSAP wat ik deze week heb geleerd. 
+Deze week heb ik niet zoveel gedaan omdat ik ziek was, maar naar mijn idee ben ik al een eind. De komende week wil ik gaan kijken voor interactiviteit op de kaart, styling gaan gebruiken en kijken naar animatie door middel van GSAP wat ik deze week heb geleerd. 
