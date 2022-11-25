@@ -7,3 +7,4 @@
 * [https://www.w3schools.com/howto/howto_js_sort_table.asp](https://www.w3schools.com/howto/howto_js_sort_table.asp)
 * [https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-data-structures/copy-array-items-using-slice](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/basic-data-structures/copy-array-items-using-slice)
 * [https://stackoverflow.com/questions/5406368/can-you-use-css-to-mirror-flip-text](https://stackoverflow.com/questions/5406368/can-you-use-css-to-mirror-flip-text)
+* [https://www.d3indepth.com/zoom-and-pan/](https://www.d3indepth.com/zoom-and-pan/)
