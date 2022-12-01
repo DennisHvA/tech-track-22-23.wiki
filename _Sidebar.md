@@ -13,7 +13,6 @@
 * [Week 6](https://github.com/DennisHvA/tech-track-22-23/wiki/week6)
 
 # Deliverable
-* [Work](https://github.com/DennisHvA/tech-track-22-23/wiki/work)
 * [Reflection](https://github.com/DennisHvA/tech-track-22-23/wiki/reflection)
 
 # Resources
