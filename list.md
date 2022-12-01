@@ -9,3 +9,4 @@
 * [https://stackoverflow.com/questions/5406368/can-you-use-css-to-mirror-flip-text](https://stackoverflow.com/questions/5406368/can-you-use-css-to-mirror-flip-text)
 * [https://www.d3indepth.com/zoom-and-pan/](https://www.d3indepth.com/zoom-and-pan/)
 * [https://stackoverflow.com/questions/20885164/how-to-create-a-responsive-map-using-d3](https://stackoverflow.com/questions/20885164/how-to-create-a-responsive-map-using-d3)
+* [https://greensock.com/docs/v3/GSAP/Timeline](https://greensock.com/docs/v3/GSAP/Timeline)
