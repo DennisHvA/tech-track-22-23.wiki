@@ -5,6 +5,8 @@
 * [Sketches](https://github.com/DennisHvA/tech-track-22-23/wiki/sketches)
 
 # Logs
+
+* [Gastcolleges](https://github.com/DennisHvA/tech-track-22-23/wiki/gastcolleges)
 * [Week 1](https://github.com/DennisHvA/tech-track-22-23/wiki/week1)
 * [Week 2](https://github.com/DennisHvA/tech-track-22-23/wiki/week2)
 * [Week 3](https://github.com/DennisHvA/tech-track-22-23/wiki/week3)
