@@ -31,3 +31,5 @@ Verhaallijnen:
 * Gepersonaliseerd
 * Quizzes
 * Zelf uit te zoeken
+
+sidenote, klinkt als een leuke stageplek
